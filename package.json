@@ -1,0 +1,11 @@
+{
+  "name": "ai-adaptive-learning-system",
+  "version": "1.0.0",
+  "description": "AI-Based Adaptive Learning Platform with Dynamic Knowledge Graph, IRT/BKT Difficulty Adaptation, and Anti-Cheating Engine",
+  "private": true,
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev"
+  }
+}
+
